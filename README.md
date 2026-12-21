@@ -16,6 +16,4 @@ Design files for the Cravo case study, a concept restaurant app that thanks peop
 
 Typefaces: Gloock for restaurant names and titles, Instrument Sans for everything else.
 
-No user interviews or usability tests have been done yet. The next step is five short usability tests.
-
 The case study page itself is in the `portfolio-website` repository.
